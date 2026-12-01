@@ -82,7 +82,7 @@ var BUILD_VER = "20261107g";
 <title>中国移动资费监控 · 数据一览</title>
 <style>
 :root{
-  --op1:#0085d0; --op2:#4cc9f0; --op3:#2dd4a7; --op1d:#0067b3;
+  --op1:#103c49; --op2:#175263; --op3:#dd9426; --op1d:#0d323d;
   --bg1:#061021; --bg2:#0a1c31; --bg3:#0e2540;
   --glass:rgba(255,255,255,.09);
   --glass2:rgba(255,255,255,.12);
@@ -101,31 +101,31 @@ var BUILD_VER = "20261107g";
 
   --soft1:rgba(0,190,255,.14); --soft2:rgba(94,233,196,.14); --softb1:rgba(0,190,255,.32); --softb2:rgba(94,233,196,.32);
   --k-flow:#5ee9a4; --k-call:#5cc8ff; --k-dir:#4cd8ea; --k-bb:#b79cff; --k-tv:#ff8ec4; --k-rt:#ffcf70; --k-on:#5ee9a4; --k-off:#ff8a95;}
-[data-op="unicom"]{ --op1:#e2231a; --op2:#ff7a45; --op3:#ffb199; --op1d:#c4160c; }
-[data-op="telecom"]{ --op1:#0057b8; --op2:#00a0e9; --op3:#4ad3c8; --op1d:#004494; }
-[data-op="broadnet"]{ --op1:#c8102e; --op2:#ff4d6d; --op3:#ff9bb0; --op1d:#a50c24; }
+[data-op="unicom"]{ --op1:#b3402a; --op2:#c65a41; --op3:#dd9426; --op1d:#93301f; }
+[data-op="telecom"]{ --op1:#175263; --op2:#2a7a8c; --op3:#b3402a; --op1d:#103c49; }
+[data-op="broadnet"]{ --op1:#dd9426; --op2:#e0a83f; --op3:#b3402a; --op1d:#b57a1c; }
 
 [data-theme="light"]{
-  --bg1:#e8f2fb; --bg2:#f4f9fe; --bg3:#ffffff;
-  --glass:rgba(255,255,255,.68);
-  --glass2:rgba(255,255,255,.82);
-  --glass3:rgba(255,255,255,.93);
-  --bd:rgba(255,255,255,.9);
-  --bd2:rgba(0,0,0,.14);
-  --tx:#08202f; --tx2:#33566f; --tx3:#557089;
+  --bg1:#f4ecdc; --bg2:#faf5e9; --bg3:#faf5e9;
+  --glass:rgba(250,245,233,.72);
+  --glass2:rgba(250,245,233,.85);
+  --glass3:rgba(250,245,233,.95);
+  --bd:rgba(34,48,44,.16);
+  --bd2:rgba(34,48,44,.2);
+  --tx:#22302c; --tx2:#4c5a54; --tx3:#4c5a54;
   --ac:var(--op1d); --ac2:var(--op1d); --ac3:var(--op1d); --ac4:var(--op1d);
   --ac2t:var(--op1d); --ac3t:var(--op1d);
-  --ok:#059669; --warn:#b45309; --bad:#e11d48;
-  --sh:0 14px 36px rgba(0,40,80,.14);
-  --sh2:0 22px 50px rgba(0,40,80,.2);
-  --soft1:rgba(0,133,208,.10); --soft2:rgba(45,212,167,.14); --softb1:rgba(0,133,208,.28); --softb2:rgba(45,212,167,.32);
-  --k-flow:#0f7a46; --k-call:#0067b3; --k-dir:#00808f; --k-bb:#6433e0; --k-tv:#c2185b; --k-rt:#9a5b00; --k-on:#0f7a46; --k-off:#c5221f;
+  --ok:#175263; --warn:#dd9426; --bad:#b3402a;
+  --sh:0 14px 36px rgba(16,60,73,.14);
+  --sh2:0 22px 50px rgba(16,60,73,.2);
+  --soft1:rgba(16,60,73,.10); --soft2:rgba(221,148,38,.14); --softb1:rgba(16,60,73,.28); --softb2:rgba(221,148,38,.32);
+  --k-flow:#175263; --k-call:#103c49; --k-dir:#b3402a; --k-bb:#dd9426; --k-tv:#4c5a54; --k-rt:#22302c; --k-on:#175263; --k-off:#b3402a;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
 body{
   min-height:100vh;
-  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
   color:var(--tx);background:var(--bg1);overflow-x:hidden;
   transition:background .45s ease,color .45s ease;
   padding-bottom:calc(28px + env(safe-area-inset-bottom));
@@ -594,7 +594,7 @@ body{
 .ckpv-dot{width:9px;height:9px;border-radius:50%;flex:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
 .ckpv-nm{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13.5px;font-weight:800}
 .ckpv-ar{flex:none;font-style:normal;color:var(--tx3);font-size:12px}
-[data-theme="light"] .ckpsel-btn{background:#fff;border-color:#dbe6f5}
+[data-theme="light"] .ckpsel-btn{background:#fff;border-color:#22302c33}
   padding:5px 8px;border-radius:8px;background:var(--bg2);border:1px solid var(--bd2);outline:none}
 .ck-wait{font-size:11.5px;color:var(--tx2);text-align:center;margin:6px 0 2px;font-variant-numeric:tabular-nums}
 .ck-logs{margin:8px auto 0;max-width:300px;text-align:left}
@@ -636,7 +636,7 @@ body{
 .modal::before{content:'';position:absolute;left:0;right:0;top:0;height:3px;z-index:7;
   background:linear-gradient(90deg,var(--op1) 0%,var(--op2) 48%,var(--op3) 100%)}
 [data-theme="light"] .modal{background:#ffffff;box-shadow:0 30px 80px rgba(0,40,80,.22)}
-[data-theme="light"] .mask{background:rgba(18,48,80,.44)}
+[data-theme="light"] .mask{background:rgba(16,60,73,.44)}
 @keyframes min{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
 .mh{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--bd);flex:none;
   background:linear-gradient(120deg,var(--soft1) 0%,rgba(255,255,255,0) 72%)}
@@ -692,7 +692,7 @@ body{
 .pv.on .pv-dot{background:rgba(255,255,255,.85);box-shadow:none}
 .pv.on .pv-sub{opacity:1}
 .pv.on .pv-ck{display:flex}
-[data-theme="light"] .pv{background:#f4f8fd;border-color:#dbe6f5}
+[data-theme="light"] .pv{background:#faf5e9;border-color:#22302c33}
 [data-theme="light"] .pv.on{border-color:var(--ica)}
 /* ---- 站点一次性公告 ---- */
 .pk-sum-h{margin-top:6px;font-size:11px;color:var(--tx3);line-height:1.5}
@@ -782,8 +782,8 @@ body{
   box-shadow:0 8px 22px rgba(0,0,0,.22)}
 .opt.on .opt-ic{background:linear-gradient(135deg,var(--op1),var(--op2));color:#fff;border-color:transparent}
 .opt.on .opt-ck{background:linear-gradient(135deg,var(--op1),var(--op2));border-color:transparent;color:#fff}
-[data-theme="light"] .opt{background:#f4f8fd;border-color:#dbe6f5}
-[data-theme="light"] .opt.on{background:#eaf3ff;border-color:var(--ac)}
+[data-theme="light"] .opt{background:#faf5e9;border-color:#22302c33}
+[data-theme="light"] .opt.on{background:#f4ecdc;border-color:var(--ac)}
 [data-theme="light"] .pk-grp{background:#ffffff}
 .opt-empty{padding:26px 10px;text-align:center;color:var(--tx3);font-size:13px}
 /* ---------- 省份选择弹窗美化 ---------- */
@@ -1544,10 +1544,10 @@ function __bootReal(){
 }
 
 var OPS = [
-  { key:"mobile", name:"中国移动", short:"移动", logo:"移", c1:"#0085d0", c2:"#4cc9f0", ready:true, src:"实时抓取 · 自动更新", href:"./index.html" },
-  { key:"unicom", name:"中国联通", short:"联通", logo:"联", c1:"#e2231a", c2:"#ff7a45", ready:true, src:"实时抓取 · 自动更新", href:"./unicom/" },
-  { key:"telecom", name:"中国电信", short:"电信", logo:"电", c1:"#0057b8", c2:"#00a0e9", ready:true, src:"实时抓取 · 自动更新", href:"./telecom/" },
-  { key:"broadnet", name:"中国广电", short:"广电", logo:"广", c1:"#c8102e", c2:"#ff4d6d", ready:true, src:"实时抓取 · 自动更新", href:"./gb/" }
+  { key:"mobile", name:"中国移动", short:"移动", logo:"移", c1:"#103c49", c2:"#175263", ready:true, src:"实时抓取 · 自动更新", href:"./index.html" },
+  { key:"unicom", name:"中国联通", short:"联通", logo:"联", c1:"#b3402a", c2:"#c65a41", ready:true, src:"实时抓取 · 自动更新", href:"./unicom/" },
+  { key:"telecom", name:"中国电信", short:"电信", logo:"电", c1:"#175263", c2:"#2a7a8c", ready:true, src:"实时抓取 · 自动更新", href:"./telecom/" },
+  { key:"broadnet", name:"中国广电", short:"广电", logo:"广", c1:"#dd9426", c2:"#e0a83f", ready:true, src:"实时抓取 · 自动更新", href:"./gb/" }
 ];
 var OP_MAP = {};
 OPS.forEach(function(o){ OP_MAP[o.key] = o; });
@@ -2374,7 +2374,7 @@ function ckProvOpen(L){
         opts.push({ value:sec, label:nm, title:tip,
           abbr: (m && m.abbr) || nm.slice(0,1),
           region: (m && m.region) || "其他",
-          ca: (m && m.ca) || "#64748b", cb: (m && m.cb) || "#94a3b8",
+          ca: (m && m.ca) || "#22302c", cb: (m && m.cb) || "#5a6b60",
           total: tot, sub: "无变化", pct: 0 });
       }
       var mx = 0;
@@ -3282,7 +3282,7 @@ function closePicker(){
 /* ---------- 省份简称 / 大区 ---------- */
 var PROV_ABBR = {北京:"京",天津:"津",上海:"沪",重庆:"渝",河北:"冀",山西:"晋",内蒙古:"蒙",辽宁:"辽",吉林:"吉",黑龙江:"黑",江苏:"苏",浙江:"浙",安徽:"皖",福建:"闽",江西:"赣",山东:"鲁",河南:"豫",湖北:"鄂",湖南:"湘",广东:"粤",广西:"桂",海南:"琼",四川:"蜀",贵州:"黔",云南:"滇",西藏:"藏",陕西:"秦",甘肃:"陇",青海:"青",宁夏:"宁",新疆:"新",香港:"港",澳门:"澳",台湾:"台"};
 var PROV_REGION = {北京:"华北",天津:"华北",河北:"华北",山西:"华北",内蒙古:"华北",辽宁:"东北",吉林:"东北",黑龙江:"东北",上海:"华东",江苏:"华东",浙江:"华东",安徽:"华东",福建:"华东",江西:"华东",山东:"华东",台湾:"华东",河南:"华中",湖北:"华中",湖南:"华中",广东:"华南",广西:"华南",海南:"华南",香港:"华南",澳门:"华南",重庆:"西南",四川:"西南",贵州:"西南",云南:"西南",西藏:"西南",陕西:"西北",甘肃:"西北",青海:"西北",宁夏:"西北",新疆:"西北"};
-var REGION_COLOR = {华中:["#f59e0b","#ffcf70"],华南:["#ec4899","#ff8ec4"],华东:["#14b8a6","#5ee9a4"],华北:["#6366f1","#8b8cf7"],西南:["#8b5cf6","#b79cff"],西北:["#ef4444","#ff8a95"],东北:["#0ea5e9","#5cc8ff"],其他:["#64748b","#94a3b8"]};
+var REGION_COLOR = {华中:["#dd9426","#e8b25a"],华南:["#b3402a","#d4694f"],华东:["#175263","#3d8a99"],华北:["#103c49","#2a6b7d"],西南:["#4c5a54","#7a8a82"],西北:["#93301f","#c65a41"],东北:["#b57a1c","#d99a2b"],其他:["#22302c","#5a6b60"]};
 var REGION_ORDER = ["华中","华南","华东","华北","西南","西北","东北","其他"];
 function provMeta(name){
   var ab = PROV_ABBR[name] || String(name || "?").slice(0,1);
