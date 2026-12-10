@@ -1,20 +1,9 @@
 {
- "updated": "2026-12-10 12:13:20",
+ "updated": "2026-11-29 16:45:54",
  "count": 15,
  "province": "湖南",
  "source": "https://www.189.cn/web/notice",
  "items": [
-  {
-   "title": "关于湖南电信部分资费停售的公告",
-   "date": "2026-12-08",
-   "offerCode": "1169227500001",
-   "type": "wt_sy_bzzx",
-   "link": "",
-   "tab": "关于湖南电信部分资费停售的公告",
-   "page_url": "",
-   "content": "<p><span style=\"color: rgb(0, 0, 0);\">尊敬的用户：</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">根据中国电信集团统一安排，我公司部分资费将于2026年12月31日24时起停止销售。现将有关事项公告如下：</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0); font-family: 黑体;\">一、停售时间</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">自2026年12月31日24时起。</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0); font-family: 黑体;\">二、停售范围</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">具体停售资费清单详见附件。</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0); font-family: 黑体;\">三、影响说明</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">（一）上述资费自停售时点起不再受理用户办理。</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">（二）已办理上述资费的存量用户不受影响，其现行资费标准、服务内容及有效期限保持不变，可正常使用至资费到期或用户主动变更。</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">（三）本次停售不影响用户现有通信服务的正常使用。</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0); font-family: 黑体;\">四、后续安排</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">后续资费政策如有调整，或替代资费上线，我公司将另行公告。用户可通过中国电信营业厅、10000号客服热线、中国电信APP查询在售资费及办理相关业务。</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">由此给您带来的不便，敬请谅解。感谢您对中国电信的长期支持。</span></p><p style=\"text-indent: 32pt;\"><span style=\"color: rgb(0, 0, 0);\">特此公告。</span></p><p> </p><p><span style=\"color: rgb(0, 0, 0);\">附件：</span><a href=\"https://www.189.cn/bigdataRecommend/2087_停售资费清单.xlsx\" target=\"_blank\"><img src=\"data:image/svg+xml;charset=utf-8;base64,PHN2ZyB0PSIxNzc4MDY1ODg0MjQwIiBjbGFzcz0iaWNvbiIgdmlld0JveD0iMCAwIDEwMjQgMTAyNCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHAtaWQ9IjE3NTEiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cGF0aCBkPSJNMTkyIDBoNDQ4LjE1MzZMOTYwIDMyMHY1NzZjMCA3MC42OTQ0LTU3LjMwNTYgMTI4LTEyOCAxMjhIMTkyQzEyMS4zMDU2IDEwMjQgNjQgOTY2LjY5NDQgNjQgODk2VjEyOEM2NCA1Ny4zMDU2IDEyMS4zMDU2IDAgMTkyIDB6IiBmaWxsPSIjMDBCRDc2IiBwLWlkPSIxNzUyIj48L3BhdGg+PHBhdGggZD0iTTM4OC41MzEyIDYzMS4yNzA0aC04MC45OTg0djU0LjgzNTJoOTUuMDY1NnYzMy44OTQ0SDI2NS4zNDRWNTE1LjI1MTJoMTM2Ljk2djM0LjE3NmgtOTQuNzcxMnY0OC43OTM2aDgwLjk5ODR2MzMuMDQ5NnogbTExMi4wNzY4LTQ1LjQyNzJsMzguNC03MC41OTJoNDguNTEybC01OS42MzUyIDEwMS41Mjk2IDYxLjE4NCAxMDMuMjE5MmgtNDkuMDg4bC0zOS4zNzI4LTcxLjcxODQtMzkuMzcyOCA3MS43MTg0SDQxMi4xNmw2MS4xNzEyLTEwMy4yMTkyLTU5LjYyMjQtMTAxLjUyOTZoNDguNTEybDM4LjQgNzAuNTkyeiBtMjY2LjkwNTYgNjUuOTU4NGE4My43NjMyIDgzLjc2MzIgMCAwIDEtNy4wNCAyOC42NzIgNjYuNjg4IDY2LjY4OCAwIDAgMS0xNi4zMDcyIDIyLjQzODRjLTYuOTM3NiA2LjIzMzYtMTUuMzQ3MiAxMS4xMTA0LTI1LjI0MTYgMTQuNjMwNC05Ljg4MTYgMy41MDcyLTIxLjE1ODQgNS4yNzM2LTMzLjgxNzYgNS4yNzM2LTEzLjEyIDAtMjQuOTA4OC0yLjI3ODQtMzUuMzY2NC02LjgyMjRhNzIuMjk0NCA3Mi4yOTQ0IDAgMCAxLTI2LjU3MjgtMTkuNjIyNGMtNy4yNzA0LTguNTI0OC0xMi44NTEyLTE4Ljg2NzItMTYuNzQyNC0zMS4wMDE2LTMuODkxMi0xMi4xNDcyLTUuODM2OC0yNS43NjY0LTUuODM2OC00MC44NTc2di0xMy40OTEyYzAtMTUuMTA0IDIuMDIyNC0yOC43MzYgNi4wNTQ0LTQwLjkyMTYgNC4wMzItMTIuMTk4NCA5LjcyOC0yMi41NTM2IDE3LjA4OC0zMS4wNzg0YTc0LjE1MDQgNzQuMTUwNCAwIDAgMSAyNi43OTA0LTE5LjY4NjRjMTAuNDk2LTQuNjA4IDIyLjIwOC02Ljg5OTIgMzUuMTQ4OC02Ljg5OTIgMTIuNzQ4OCAwIDI0LjAyNTYgMS44MDQ4IDMzLjgxNzYgNS40MTQ0IDkuODA0OCAzLjYwOTYgMTguMTI0OCA4LjYyNzIgMjQuOTYgMTUuMDUyOGE2OC4zNjQ4IDY4LjM2NDggMCAwIDEgMTYuMDM4NCAyMi45MTJjMy44NCA4Ljg3MDQgNi4yNzIgMTguNDk2IDcuMzA4OCAyOC45MDI0aC00Mi4xODg4YTYzLjgzMzYgNjMuODMzNiAwIDAgMC0zLjE2MTYtMTYuMTY2NCAzMS43MzEyIDMxLjczMTIgMCAwIDAtNy4xMDQtMTEuODE0NCAyOS4zNjMyIDI5LjM2MzIgMCAwIDAtMTEuOTU1Mi03LjI0NDhjLTQuODY0LTEuNjM4NC0xMC43Nzc2LTIuNDU3Ni0xNy43MTUyLTIuNDU3Ni0xNC4yNDY0IDAtMjQuODcwNCA1LjE3MTItMzEuODQ2NCAxNS41MzkyLTYuOTg4OCAxMC4zNjgtMTAuNDgzMiAyNi40MDY0LTEwLjQ4MzIgNDguMTY2NHYxMy43NzI4YzAgMTAuNTk4NCAwLjc2OCAxOS44Nzg0IDIuMzI5NiAyNy44NTI4IDEuNTM2IDcuOTYxNiAzLjk2OCAxNC42MTc2IDcuMjk2IDE5Ljk2OCAzLjMyOCA1LjMzNzYgNy42NTQ0IDkuMzQ0IDEyLjk1MzYgMTIuMDE5MiA1LjI4NjQgMi42NzUyIDExLjY4NjQgNC4wMDY0IDE5LjIgNC4wMDY0IDYuNjU2IDAgMTIuMzkwNC0wLjc1NTIgMTcuMjE2LTIuMjUyOCA0LjgyNTYtMS40OTc2IDguODU3Ni0zLjc3NiAxMi4wOTYtNi44MjI0YTMwLjcyIDMwLjcyIDAgMCAwIDcuNTI2NC0xMS40NTZjMS43NzkyLTQuNTk1MiAyLjkwNTYtOS45MzI4IDMuMzY2NC0xNi4wMjU2aDQyLjE4ODh6IiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIuOSIgcC1pZD0iMTc1MyI+PC9wYXRoPjxwYXRoIGQ9Ik02NDAgMGwzMjAgMzIwSDc2OGMtNzAuNjk0NCAwLTEyOC01Ny4zMDU2LTEyOC0xMjhWMHoiIGZpbGw9IiMxOUVBOUMiIHAtaWQ9IjE3NTQiPjwvcGF0aD48L3N2Zz4=\" alt=\"2087\" data-href=\"\" style=\"width: 12px;\"/> &nbsp;停售资费清单.xlsx</a></p><p> </p><p> </p><p style=\"text-align: right;\"><span style=\"color: rgb(0, 0, 0);\">中国电信股份有限公司湖南分公司</span></p><p style=\"text-align: right;\"><span style=\"color: rgb(0, 0, 0);\">2026年12月8日</span></p><p><br></p>",
-   "summary": "尊敬的用户：\n根据中国电信集团统一安排，我公司部分资费将于2026年12月31日24时起停止销售。现将有关事项公告如下：\n一、停售时间\n自2026年12月31日24时起。\n二、停售范围\n具体停售资费清"
-  },
   {
    "title": "湖南电信一证多卡业务办理营业厅公示",
    "date": "2026-11-23",
@@ -168,6 +157,17 @@
    "page_url": "",
    "content": "<p> &nbsp; &nbsp; &nbsp; &nbsp;为更好地服务客户，我公司将于10月15日01：00-06:00对移动网络进行升级维护，期间可能会短时影响长沙电信天心区、雨花区、长沙县部分用户的手机通信，给您造成不便，敬请谅解。</p><p><br></p><p style=\"text-indent: 28pt; text-align: right;\"><span style=\"color: rgb(0, 0, 0);\">中国电信长沙公司</span></p><p style=\"text-indent: 28pt; text-align: right;\">2026年10月12日</p>",
    "summary": "为更好地服务客户，我公司将于10月15日01：00-06:00对移动网络进行升级维护，期间可能会短时影响长沙电信天心区、雨花区、长沙县部分用户的手机通信，给您造成不便，敬请谅解。\n\n中国电信长沙公司\n"
+  },
+  {
+   "title": "关于中国电信宁乡公司双凫铺机房割接的公告",
+   "date": "2026-10-12",
+   "offerCode": "715568600001",
+   "type": "wt_sy_bzzx",
+   "link": "",
+   "tab": "关于中国电信宁乡公司双凫铺机房割接的公告",
+   "page_url": "",
+   "content": "<p> &nbsp; &nbsp; &nbsp; &nbsp;为更好地服务客户，我公司计划于 2026 年 10 月 12 日凌晨 1:30-3:00对宁乡双凫铺机房进行割接，割接期间将影响宁乡市黄材、流沙河、灰汤、横市、老粮仓、巷子口、龙田、青山桥乡镇部分电信用户固定电话、宽带上网、电视等业务的使用，割接完成即可恢复，给您带来不便，敬请谅解。 感谢您对中国电信的支持！</p><p><br></p><p style=\"text-indent: 28pt; text-align: right;\"><span style=\"color: rgb(0, 0, 0);\">中国电信宁乡公司</span></p><p style=\"text-indent: 28pt; text-align: right;\">2026年10月12日</p>",
+   "summary": "为更好地服务客户，我公司计划于 2026 年 10 月 12 日凌晨 1:30-3:00对宁乡双凫铺机房进行割接，割接期间将影响宁乡市黄材、流沙河、灰汤、横市、老粮仓、巷子口、龙田、青山桥乡镇部分电信"
   }
  ]
 }
